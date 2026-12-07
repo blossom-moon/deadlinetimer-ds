@@ -1,0 +1,18 @@
+# CI: синхронізація токенів Figma ↔ GitHub (рекомендація з ШІ-аудиту, Завдання 6)
+name: design-tokens
+on:
+  pull_request:
+    paths: ['tokens/**', 'build-tokens.mjs']
+jobs:
+  build-and-diff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm ci
+      - run: npm run tokens
+      # згенеровані файли мають збігатися з закомітеними — інакше токени змінено без перезбірки
+      - run: git diff --exit-code build/
+      - name: Design QA (Playwright)
+        run: pip install playwright && playwright install chromium && python3 qa/qa_run.py playground/index.html ci
