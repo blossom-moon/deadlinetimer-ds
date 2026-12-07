@@ -1,0 +1,112 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --primitive-color-indigo-50: #e8ebff;
+  --primitive-color-indigo-200: #a9b8ff;
+  --primitive-color-indigo-500: #3d5afe;
+  --primitive-color-indigo-700: #1d4ed8;
+  --primitive-color-red-50: #fdecea;
+  --primitive-color-red-300: #eb8a8a;
+  --primitive-color-red-700: #b42318;
+  --primitive-color-green-300: #8fd3b0;
+  --primitive-color-green-700: #237a2a;
+  --primitive-color-amber-300: #f2c94c;
+  --primitive-color-neutral-0: #ffffff;
+  --primitive-color-neutral-200: #e0e0e0;
+  --primitive-color-neutral-600: #616161;
+  --primitive-color-neutral-900: #212121;
+  --primitive-color-neutral-900a18: rgba(33, 33, 33, 0.18); /** neutral.900 @ 18% — тінь */
+  --primitive-space-50: 2px;
+  --primitive-space-100: 4px;
+  --primitive-space-200: 8px;
+  --primitive-space-300: 12px;
+  --primitive-space-400: 16px;
+  --primitive-size-1100: 44px;
+  --primitive-radius-md: 8px;
+  --primitive-radius-lg: 16px;
+  --primitive-font-family-base: Inter, system-ui, sans-serif;
+  --primitive-font-size-200: 14px;
+  --primitive-font-size-300: 18px;
+  --primitive-font-weight-medium: 500;
+  --primitive-font-weight-semibold: 600;
+  --primitive-font-weight-bold: 700;
+  --primitive-opacity-50: 0.5;
+  --primitive-border-width-thin: 1.5px;
+  --primitive-border-width-thick: 2px;
+  --semantic-color-surface-card: #e8ebff; /** Фон звичайної картки */
+  --semantic-color-surface-critical: #fdecea; /** Фон картки з критичним дедлайном */
+  --semantic-color-surface-control: #ffffff; /** Фон кнопок і полів */
+  --semantic-color-text-primary: #212121;
+  --semantic-color-text-secondary: #616161;
+  --semantic-color-text-action: #3d5afe;
+  --semantic-color-text-on-accent: #ffffff;
+  --semantic-color-feedback-error: #b42318;
+  --semantic-color-feedback-success: #237a2a;
+  --semantic-color-border-default: #e0e0e0;
+  --semantic-color-border-action: #3d5afe;
+  --semantic-color-focus-ring: #1d4ed8;
+  --semantic-color-progress-track: #e0e0e0;
+  --semantic-color-progress-safe: #8fd3b0;
+  --semantic-color-progress-warning: #f2c94c;
+  --semantic-color-progress-critical: #eb8a8a;
+  --semantic-color-progress-indicator: #3d5afe;
+  --semantic-color-skeleton: #e0e0e0;
+  --semantic-color-elevation-hover: rgba(33, 33, 33, 0.18);
+  --semantic-spacing-card-padding: 16px;
+  --semantic-spacing-card-gap: 12px;
+  --semantic-spacing-card-padding-y: 12px; /** Вертикальний внутрішній відступ картки */
+  --semantic-spacing-inline: 8px;
+  --semantic-spacing-stack: 4px;
+  --semantic-spacing-hairline: 2px;
+  --semantic-spacing-control: 12px;
+  --semantic-radius-surface: 16px;
+  --semantic-radius-control: 8px;
+  --semantic-size-touch-target: 44px; /** WCAG 2.5.5 / 2.5.8 — мінімальна тач-зона */
+  --semantic-typography-title: 18px;
+  --semantic-typography-body: 14px;
+  --semantic-opacity-disabled: 0.5;
+  --semantic-border-width-control: 1.5px;
+  --semantic-border-width-focus: 2px;
+  --component-deadline-card-bg-default: #e8ebff;
+  --component-deadline-card-bg-critical: #fdecea;
+  --component-deadline-card-text-title: #212121;
+  --component-deadline-card-text-secondary: #616161;
+  --component-deadline-card-text-meta: #212121;
+  --component-deadline-card-text-meta-critical: #b42318;
+  --component-deadline-card-badge-bg-done: #237a2a;
+  --component-deadline-card-badge-text: #ffffff;
+  --component-deadline-card-badge-radius: 8px;
+  --component-deadline-card-badge-padding-x: 8px;
+  --component-deadline-card-badge-padding-y: 2px;
+  --component-deadline-card-button-bg: #ffffff;
+  --component-deadline-card-button-border: #e0e0e0;
+  --component-deadline-card-button-border-primary: #3d5afe;
+  --component-deadline-card-button-text-primary: #3d5afe;
+  --component-deadline-card-button-text-danger: #b42318;
+  --component-deadline-card-button-radius: 8px;
+  --component-deadline-card-button-min-size: 44px;
+  --component-deadline-card-button-padding-x: 12px;
+  --component-deadline-card-button-border-width: 1.5px;
+  --component-deadline-card-ring-track: #e0e0e0;
+  --component-deadline-card-ring-fill-safe: #8fd3b0;
+  --component-deadline-card-ring-fill-critical: #eb8a8a;
+  --component-deadline-card-ring-indicator: #3d5afe;
+  --component-deadline-card-ring-indicator-critical: #b42318;
+  --component-deadline-card-ring-indicator-done: #237a2a;
+  --component-deadline-card-ring-label: #212121;
+  --component-deadline-card-focus-ring: #1d4ed8;
+  --component-deadline-card-focus-width: 2px;
+  --component-deadline-card-skeleton: #e0e0e0;
+  --component-deadline-card-padding: 16px;
+  --component-deadline-card-padding-y: 12px;
+  --component-deadline-card-gap: 12px;
+  --component-deadline-card-inline-gap: 8px;
+  --component-deadline-card-stack-gap: 4px;
+  --component-deadline-card-radius: 16px;
+  --component-deadline-card-title-size: 18px;
+  --component-deadline-card-body-size: 14px;
+  --component-deadline-card-disabled-opacity: 0.5;
+  --component-deadline-card-shadow-hover: rgba(33, 33, 33, 0.18);
+}
