@@ -82,7 +82,7 @@ export function DeadlineCard(props: DeadlineCardProps) {
   const remove = () => { if (inactive) return; setDeleting(true); onDelete?.(id); };
 
   const bg = status === 'critical' ? 'bg-deadline-card-bg-critical' : 'bg-deadline-card-bg-default';
-  const btnBase = 'dc-btn inline-flex items-center justify-center h-9 px-deadline-card-button-padding-x rounded-deadline-card-button-radius bg-deadline-card-button-bg text-deadline-card-body-size font-medium whitespace-nowrap';
+  const btnBase = 'dc-btn inline-flex items-center justify-center min-h-deadline-card-button-min-size min-w-deadline-card-button-min-size px-deadline-card-button-padding-x rounded-deadline-card-button-radius bg-deadline-card-button-bg text-deadline-card-body-size font-medium whitespace-nowrap';
   const btnBorder = { borderWidth: 'var(--component-deadline-card-button-border-width)', borderStyle: 'solid' } as React.CSSProperties;
 
   if (isLoading) {
@@ -117,7 +117,7 @@ export function DeadlineCard(props: DeadlineCardProps) {
               <span className="font-semibold rounded-deadline-card-badge-radius bg-deadline-card-badge-bg-done text-deadline-card-badge-text px-deadline-card-badge-padding-x py-deadline-card-badge-padding-y">Здано</span>
               <span className="text-deadline-card-text-secondary">{fmtDate(dueAt)}, вчасно</span>
             </>) : status === 'critical' || left.overdue ? (
-              <span className={'font-semibold text-red-700'}>● {left.overdue ? 'Прострочено' : `Критично: ${left.text.replace('Залишилось ', '')}`}</span>
+              <span className={'font-semibold text-deadline-card-text-meta-critical'}>● {left.overdue ? 'Прострочено' : `Критично: ${left.text.replace('Залишилось ', '')}`}</span>
             ) : (
               <span className="text-deadline-card-text-meta">{left.text}</span>
             )}
