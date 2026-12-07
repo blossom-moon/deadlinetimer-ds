@@ -1,0 +1,26 @@
+/* ===== DeadlineCard: стилі, яких немає в утилітах Tailwind ===== */
+.dc-root { container-type: inline-size; container-name: dc; }
+/* Типографіка як у Figma: Inter, line-height AUTO (≈1.21) → 22 px для 18, 17 px для 14 */
+.dc-card { font-family: var(--primitive-font-family-base); line-height: 1.21; }
+/* state=focus у Figma: рамка 2 px навколо картки, коли фокус усередині */
+.dc-card:has(.dc-btn:focus-visible) { box-shadow: inset 0 0 0 var(--component-deadline-card-focus-width) var(--component-deadline-card-focus-ring); }
+.dc-btn:focus-visible, .dc-card:focus-visible {
+  outline: var(--component-deadline-card-focus-width) solid var(--component-deadline-card-focus-ring);
+  outline-offset: 2px;
+}
+.dc-btn:focus:not(:focus-visible) { outline: none; }
+.dc-card:hover { box-shadow: 0 4px 12px var(--component-deadline-card-shadow-hover); }
+.dc-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.dc-subject { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dc-shimmer { background: linear-gradient(90deg, var(--component-deadline-card-skeleton) 0%, #f2f2f2 50%, var(--component-deadline-card-skeleton) 100%); background-size: 200% 100%; animation: dcShimmer 1.2s linear infinite; }
+@keyframes dcShimmer { from { background-position: 200% 0 } to { background-position: -200% 0 } }
+@media (prefers-reduced-motion: reduce) { .dc-shimmer { animation: none; } }
+.dc-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "text ring" "actions ring";
+  column-gap: var(--component-deadline-card-gap); row-gap: var(--component-deadline-card-stack-gap); }
+.dc-text { grid-area: text; } .dc-ring { grid-area: ring; align-self: start; } .dc-actions { grid-area: actions; padding-top: var(--component-deadline-card-stack-gap); }
+
+/* v1.0-rc: розкладка не реагує на ширину контейнера; ряд кнопок не переноситься */
+.dc-actions { flex-wrap: nowrap; }
+
+/* ===== Оболонка Storybook Playground (не входить у компонент) ===== */
+* { box-sizing: border-box; }
