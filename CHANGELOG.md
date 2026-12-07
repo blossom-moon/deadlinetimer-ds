@@ -2,6 +2,16 @@
 
 Формат: [Keep a Changelog](https://keepachangelog.com/uk/1.1.0/), версії — [SemVer](https://semver.org/lang/uk/).
 
+## [1.1.0] — 2026-12-07 · Dark theme
+### Added
+- Режим **Dark** для колекції `DS · 2 Semantic` (Figma) і `tokens/themes/dark.json` → `build/tokens.dark.css` (`[data-ds-theme="dark"]`).
+- 10 примітивів для темної палітри.
+- Перемикач теми у Storybook Playground.
+### Changed
+- Shimmer-скелетон використовує лише токен `--component-deadline-card-skeleton`.
+### Regression
+- DTQ-DQA-01…06 — Pass; BUG-01…03 — не відтворюються. Breaking Changes — немає.
+
 ## [1.0.0] — 2026-12-07 · Component Release v1.0
 ### Design Tokens
 - Трирівнева архітектура W3C DTCG: Primitive (32) → Semantic (34) → Component (40); Style Dictionary 5 → `tokens.css`, `tailwind.tokens.js`.
