@@ -19,7 +19,8 @@ StyleDictionary.registerFormat({
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: ['./src/**/*.{ts,tsx,html}'],
-    theme: {
+  darkMode: ['selector', '[data-ds-theme="dark"]'],
+  theme: {
     extend: {
       colors: {
 ${block(colors)}
@@ -65,3 +66,21 @@ const sd = new StyleDictionary({
 
 await sd.buildAllPlatforms();
 
+// v1.1 — Dark theme: перевизначення семантичного рівня → [data-ds-theme="dark"]
+const sdDark = new StyleDictionary({
+  source: ['tokens/tokens.json', 'tokens/themes/dark.json'],
+  log: { verbosity: 'silent', warnings: 'disabled' },
+  platforms: {
+    css: {
+      transformGroup: 'css',
+      buildPath: 'build/',
+      files: [{
+        destination: 'tokens.dark.css', format: 'css/variables',
+        // компонентні токени перевизначаються теж: var() у custom properties резолвиться там, де їх оголошено
+        filter: (token) => token.filePath.includes('themes/dark.json') || token.path[0] === 'component',
+        options: { outputReferences: true, selector: '[data-ds-theme="dark"]' },
+      }],
+    },
+  },
+});
+await sdDark.buildAllPlatforms();

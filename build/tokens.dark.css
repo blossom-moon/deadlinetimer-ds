@@ -1,0 +1,65 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+[data-ds-theme="dark"] {
+  --semantic-color-surface-card: var(--primitive-color-indigo-900);
+  --semantic-color-surface-critical: var(--primitive-color-red-900);
+  --semantic-color-surface-control: var(--primitive-color-neutral-800);
+  --semantic-color-text-primary: var(--primitive-color-neutral-50);
+  --semantic-color-text-secondary: var(--primitive-color-neutral-300);
+  --semantic-color-text-action: var(--primitive-color-indigo-200);
+  --semantic-color-text-on-accent: var(--primitive-color-neutral-900);
+  --semantic-color-feedback-error: var(--primitive-color-red-300);
+  --semantic-color-feedback-success: var(--primitive-color-green-300);
+  --semantic-color-border-default: var(--primitive-color-neutral-700);
+  --semantic-color-border-action: var(--primitive-color-indigo-200);
+  --semantic-color-focus-ring: var(--primitive-color-indigo-300);
+  --semantic-color-progress-track: var(--primitive-color-neutral-700);
+  --semantic-color-progress-safe: var(--primitive-color-green-800);
+  --semantic-color-progress-warning: var(--primitive-color-amber-300);
+  --semantic-color-progress-critical: var(--primitive-color-red-800);
+  --semantic-color-progress-indicator: var(--primitive-color-indigo-300);
+  --semantic-color-skeleton: var(--primitive-color-neutral-700);
+  --semantic-color-elevation-hover: var(--primitive-color-neutral-950a50);
+  --component-deadline-card-bg-default: var(--semantic-color-surface-card);
+  --component-deadline-card-bg-critical: var(--semantic-color-surface-critical);
+  --component-deadline-card-text-title: var(--semantic-color-text-primary);
+  --component-deadline-card-text-secondary: var(--semantic-color-text-secondary);
+  --component-deadline-card-text-meta: var(--semantic-color-text-primary);
+  --component-deadline-card-text-meta-critical: var(--semantic-color-feedback-error);
+  --component-deadline-card-badge-bg-done: var(--semantic-color-feedback-success);
+  --component-deadline-card-badge-text: var(--semantic-color-text-on-accent);
+  --component-deadline-card-badge-radius: var(--semantic-radius-control);
+  --component-deadline-card-badge-padding-x: var(--semantic-spacing-inline);
+  --component-deadline-card-badge-padding-y: var(--semantic-spacing-hairline);
+  --component-deadline-card-button-bg: var(--semantic-color-surface-control);
+  --component-deadline-card-button-border: var(--semantic-color-border-default);
+  --component-deadline-card-button-border-primary: var(--semantic-color-border-action);
+  --component-deadline-card-button-text-primary: var(--semantic-color-text-action);
+  --component-deadline-card-button-text-danger: var(--semantic-color-feedback-error);
+  --component-deadline-card-button-radius: var(--semantic-radius-control);
+  --component-deadline-card-button-min-size: var(--semantic-size-touch-target);
+  --component-deadline-card-button-padding-x: var(--semantic-spacing-control);
+  --component-deadline-card-button-border-width: var(--semantic-border-width-control);
+  --component-deadline-card-ring-track: var(--semantic-color-progress-track);
+  --component-deadline-card-ring-fill-safe: var(--semantic-color-progress-safe);
+  --component-deadline-card-ring-fill-critical: var(--semantic-color-progress-critical);
+  --component-deadline-card-ring-indicator: var(--semantic-color-progress-indicator);
+  --component-deadline-card-ring-indicator-critical: var(--semantic-color-feedback-error);
+  --component-deadline-card-ring-indicator-done: var(--semantic-color-feedback-success);
+  --component-deadline-card-ring-label: var(--semantic-color-text-primary);
+  --component-deadline-card-focus-ring: var(--semantic-color-focus-ring);
+  --component-deadline-card-focus-width: var(--semantic-border-width-focus);
+  --component-deadline-card-skeleton: var(--semantic-color-skeleton);
+  --component-deadline-card-padding: var(--semantic-spacing-card-padding);
+  --component-deadline-card-padding-y: var(--semantic-spacing-card-padding-y);
+  --component-deadline-card-gap: var(--semantic-spacing-card-gap);
+  --component-deadline-card-inline-gap: var(--semantic-spacing-inline);
+  --component-deadline-card-stack-gap: var(--semantic-spacing-stack);
+  --component-deadline-card-radius: var(--semantic-radius-surface);
+  --component-deadline-card-title-size: var(--semantic-typography-title);
+  --component-deadline-card-body-size: var(--semantic-typography-body);
+  --component-deadline-card-disabled-opacity: var(--semantic-opacity-disabled);
+  --component-deadline-card-shadow-hover: var(--semantic-color-elevation-hover);
+}
