@@ -1,0 +1,112 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --primitive-color-indigo-50: #e8ebff;
+  --primitive-color-indigo-200: #a9b8ff;
+  --primitive-color-indigo-500: #3d5afe;
+  --primitive-color-indigo-700: #1d4ed8;
+  --primitive-color-red-50: #fdecea;
+  --primitive-color-red-300: #eb8a8a;
+  --primitive-color-red-700: #b42318;
+  --primitive-color-green-300: #8fd3b0;
+  --primitive-color-green-700: #237a2a;
+  --primitive-color-amber-300: #f2c94c;
+  --primitive-color-neutral-0: #ffffff;
+  --primitive-color-neutral-200: #e0e0e0;
+  --primitive-color-neutral-600: #616161;
+  --primitive-color-neutral-900: #212121;
+  --primitive-color-neutral-900a18: rgba(33, 33, 33, 0.18); /** neutral.900 @ 18% — тінь */
+  --primitive-space-50: 2px;
+  --primitive-space-100: 4px;
+  --primitive-space-200: 8px;
+  --primitive-space-300: 12px;
+  --primitive-space-400: 16px;
+  --primitive-size-1100: 44px;
+  --primitive-radius-md: 8px;
+  --primitive-radius-lg: 16px;
+  --primitive-font-family-base: Inter, system-ui, sans-serif;
+  --primitive-font-size-200: 14px;
+  --primitive-font-size-300: 18px;
+  --primitive-font-weight-medium: 500;
+  --primitive-font-weight-semibold: 600;
+  --primitive-font-weight-bold: 700;
+  --primitive-opacity-50: 0.5;
+  --primitive-border-width-thin: 1.5px;
+  --primitive-border-width-thick: 2px;
+  --semantic-color-surface-card: var(--primitive-color-indigo-50); /** Фон звичайної картки */
+  --semantic-color-surface-critical: var(--primitive-color-red-50); /** Фон картки з критичним дедлайном */
+  --semantic-color-surface-control: var(--primitive-color-neutral-0); /** Фон кнопок і полів */
+  --semantic-color-text-primary: var(--primitive-color-neutral-900);
+  --semantic-color-text-secondary: var(--primitive-color-neutral-600);
+  --semantic-color-text-action: var(--primitive-color-indigo-500);
+  --semantic-color-text-on-accent: var(--primitive-color-neutral-0);
+  --semantic-color-feedback-error: var(--primitive-color-red-700);
+  --semantic-color-feedback-success: var(--primitive-color-green-700);
+  --semantic-color-border-default: var(--primitive-color-neutral-200);
+  --semantic-color-border-action: var(--primitive-color-indigo-500);
+  --semantic-color-focus-ring: var(--primitive-color-indigo-700);
+  --semantic-color-progress-track: var(--primitive-color-neutral-200);
+  --semantic-color-progress-safe: var(--primitive-color-green-300);
+  --semantic-color-progress-warning: var(--primitive-color-amber-300);
+  --semantic-color-progress-critical: var(--primitive-color-red-300);
+  --semantic-color-progress-indicator: var(--primitive-color-indigo-500);
+  --semantic-color-skeleton: var(--primitive-color-neutral-200);
+  --semantic-color-elevation-hover: var(--primitive-color-neutral-900a18);
+  --semantic-spacing-card-padding: var(--primitive-space-400);
+  --semantic-spacing-card-gap: var(--primitive-space-300);
+  --semantic-spacing-card-padding-y: var(--primitive-space-300); /** Вертикальний внутрішній відступ картки */
+  --semantic-spacing-inline: var(--primitive-space-200);
+  --semantic-spacing-stack: var(--primitive-space-100);
+  --semantic-spacing-hairline: var(--primitive-space-50);
+  --semantic-spacing-control: var(--primitive-space-300);
+  --semantic-radius-surface: var(--primitive-radius-lg);
+  --semantic-radius-control: var(--primitive-radius-md);
+  --semantic-size-touch-target: var(--primitive-size-1100); /** WCAG 2.5.5 / 2.5.8 — мінімальна тач-зона */
+  --semantic-typography-title: var(--primitive-font-size-300);
+  --semantic-typography-body: var(--primitive-font-size-200);
+  --semantic-opacity-disabled: var(--primitive-opacity-50);
+  --semantic-border-width-control: var(--primitive-border-width-thin);
+  --semantic-border-width-focus: var(--primitive-border-width-thick);
+  --component-deadline-card-bg-default: var(--semantic-color-surface-card);
+  --component-deadline-card-bg-critical: var(--semantic-color-surface-critical);
+  --component-deadline-card-text-title: var(--semantic-color-text-primary);
+  --component-deadline-card-text-secondary: var(--semantic-color-text-secondary);
+  --component-deadline-card-text-meta: var(--semantic-color-text-primary);
+  --component-deadline-card-text-meta-critical: var(--semantic-color-feedback-error);
+  --component-deadline-card-badge-bg-done: var(--semantic-color-feedback-success);
+  --component-deadline-card-badge-text: var(--semantic-color-text-on-accent);
+  --component-deadline-card-badge-radius: var(--semantic-radius-control);
+  --component-deadline-card-badge-padding-x: var(--semantic-spacing-inline);
+  --component-deadline-card-badge-padding-y: var(--semantic-spacing-hairline);
+  --component-deadline-card-button-bg: var(--semantic-color-surface-control);
+  --component-deadline-card-button-border: var(--semantic-color-border-default);
+  --component-deadline-card-button-border-primary: var(--semantic-color-border-action);
+  --component-deadline-card-button-text-primary: var(--semantic-color-text-action);
+  --component-deadline-card-button-text-danger: var(--semantic-color-feedback-error);
+  --component-deadline-card-button-radius: var(--semantic-radius-control);
+  --component-deadline-card-button-min-size: var(--semantic-size-touch-target);
+  --component-deadline-card-button-padding-x: var(--semantic-spacing-control);
+  --component-deadline-card-button-border-width: var(--semantic-border-width-control);
+  --component-deadline-card-ring-track: var(--semantic-color-progress-track);
+  --component-deadline-card-ring-fill-safe: var(--semantic-color-progress-safe);
+  --component-deadline-card-ring-fill-critical: var(--semantic-color-progress-critical);
+  --component-deadline-card-ring-indicator: var(--semantic-color-progress-indicator);
+  --component-deadline-card-ring-indicator-critical: var(--semantic-color-feedback-error);
+  --component-deadline-card-ring-indicator-done: var(--semantic-color-feedback-success);
+  --component-deadline-card-ring-label: var(--semantic-color-text-primary);
+  --component-deadline-card-focus-ring: var(--semantic-color-focus-ring);
+  --component-deadline-card-focus-width: var(--semantic-border-width-focus);
+  --component-deadline-card-skeleton: var(--semantic-color-skeleton);
+  --component-deadline-card-padding: var(--semantic-spacing-card-padding);
+  --component-deadline-card-padding-y: var(--semantic-spacing-card-padding-y);
+  --component-deadline-card-gap: var(--semantic-spacing-card-gap);
+  --component-deadline-card-inline-gap: var(--semantic-spacing-inline);
+  --component-deadline-card-stack-gap: var(--semantic-spacing-stack);
+  --component-deadline-card-radius: var(--semantic-radius-surface);
+  --component-deadline-card-title-size: var(--semantic-typography-title);
+  --component-deadline-card-body-size: var(--semantic-typography-body);
+  --component-deadline-card-disabled-opacity: var(--semantic-opacity-disabled);
+  --component-deadline-card-shadow-hover: var(--semantic-color-elevation-hover);
+}
