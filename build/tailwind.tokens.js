@@ -2,7 +2,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: ['./src/**/*.{ts,tsx,html}'],
-    theme: {
+  darkMode: ['selector', '[data-ds-theme="dark"]'],
+  theme: {
     extend: {
       colors: {
         'surface-card': 'var(--semantic-color-surface-card)',

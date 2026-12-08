@@ -1,0 +1,79 @@
+{
+  "$description": "DeadlineTimer v1.1 — Dark theme: перевизначення лише семантичного рівня (Primitive і Component не змінюються)",
+  "semantic": {
+    "color": {
+      "$type": "color",
+      "surface": {
+        "card": {
+          "$value": "{primitive.color.indigo.900}"
+        },
+        "critical": {
+          "$value": "{primitive.color.red.900}"
+        },
+        "control": {
+          "$value": "{primitive.color.neutral.800}"
+        }
+      },
+      "text": {
+        "primary": {
+          "$value": "{primitive.color.neutral.50}"
+        },
+        "secondary": {
+          "$value": "{primitive.color.neutral.300}"
+        },
+        "action": {
+          "$value": "{primitive.color.indigo.200}"
+        },
+        "onAccent": {
+          "$value": "{primitive.color.neutral.900}"
+        }
+      },
+      "feedback": {
+        "error": {
+          "$value": "{primitive.color.red.300}"
+        },
+        "success": {
+          "$value": "{primitive.color.green.300}"
+        }
+      },
+      "border": {
+        "default": {
+          "$value": "{primitive.color.neutral.700}"
+        },
+        "action": {
+          "$value": "{primitive.color.indigo.200}"
+        }
+      },
+      "focus": {
+        "ring": {
+          "$value": "{primitive.color.indigo.300}"
+        }
+      },
+      "progress": {
+        "track": {
+          "$value": "{primitive.color.neutral.700}"
+        },
+        "safe": {
+          "$value": "{primitive.color.green.800}"
+        },
+        "warning": {
+          "$value": "{primitive.color.amber.300}"
+        },
+        "critical": {
+          "$value": "{primitive.color.red.800}"
+        },
+        "indicator": {
+          "$value": "{primitive.color.indigo.300}"
+        }
+      },
+      "skeleton": {
+        "$value": "{primitive.color.neutral.700}"
+      },
+      "elevation": {
+        "hover": {
+          "$value": "{primitive.color.neutral.950a50}"
+        }
+      }
+    }
+  }
+}
