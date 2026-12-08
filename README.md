@@ -18,7 +18,7 @@ python3 qa/qa_run.py playground/index.html local   # 6 тест-кейсів DTQ
 ```
 
 Figma: секція «ЛАБОРАТОРНА №21 · Design-to-Code та Design Engineering», колекції `DS · 1 Primitive`, `DS · 2 Semantic`, `DS · 3 Component`.
-Storybook Playground: https://claude.ai/artifact/F79yphuJ8JYDruybrnTsTp
+Storybook Playground: https://blossom-moon.github.io/deadlinetimer-ds/playground/
 
 Гілки: `main`, `fix/dqa-deadline-card-v1.0` → [PR #1](https://github.com/blossom-moon/deadlinetimer-ds/pull/1), `feat/ds-deadline-card-v1.1-dark-theme` → [PR #2](https://github.com/blossom-moon/deadlinetimer-ds/pull/2). Release Note — [CHANGELOG.md](CHANGELOG.md).
 
