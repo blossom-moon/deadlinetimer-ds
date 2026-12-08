@@ -2,17 +2,26 @@
 name: design-tokens
 on:
   pull_request:
-    paths: ['tokens/**', 'build-tokens.mjs']
+    paths: ['tokens/**', 'build-tokens.mjs', 'build/**', 'playground/**', 'qa/**', '.github/workflows/tokens.yml']
+  workflow_dispatch:
 jobs:
   build-and-diff:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20 }
+        with: { node-version: 20, cache: npm }
       - run: npm ci
-      - run: npm run tokens
+      - name: Build tokens (Style Dictionary)
+        run: npm run tokens
       # згенеровані файли мають збігатися з закомітеними — інакше токени змінено без перезбірки
-      - run: git diff --exit-code build/
-      - name: Design QA (Playwright)
-        run: pip install playwright && playwright install chromium && python3 qa/qa_run.py playground/index.html ci
+      - name: Generated files are up to date
+        run: git diff --exit-code build/
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Design QA (Playwright, DTQ-DQA-01…06)
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          python qa/qa_run.py playground/index.html ci
+          python -c "import json,sys; r=json.load(open('qa/out/ci_results.json'))['results']; f=[x['id'] for x in r if x['status']!='Pass']; print('Fail:', f or 'none'); sys.exit(1 if f else 0)"
