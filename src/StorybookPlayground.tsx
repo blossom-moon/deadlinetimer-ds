@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { DeadlineCard, type DeadlineCardProps } from './DeadlineCard';
 import '../build/tokens.css';
 
-const BUILD = 'v1.0-rc';
+const BUILD = 'v1.0';
 
 /* ============================================================
  * Частина 2 · StorybookPlayground.tsx — вітрина документації
