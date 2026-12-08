@@ -5,19 +5,29 @@
 :root {
   --primitive-color-indigo-50: #e8ebff;
   --primitive-color-indigo-200: #a9b8ff;
+  --primitive-color-indigo-300: #8c9eff;
   --primitive-color-indigo-500: #3d5afe;
   --primitive-color-indigo-700: #1d4ed8;
+  --primitive-color-indigo-900: #1b2040;
   --primitive-color-red-50: #fdecea;
   --primitive-color-red-300: #eb8a8a;
   --primitive-color-red-700: #b42318;
+  --primitive-color-red-800: #7a2620;
+  --primitive-color-red-900: #3a1a1a;
   --primitive-color-green-300: #8fd3b0;
   --primitive-color-green-700: #237a2a;
+  --primitive-color-green-800: #1f5c3d;
   --primitive-color-amber-300: #f2c94c;
   --primitive-color-neutral-0: #ffffff;
+  --primitive-color-neutral-50: #f5f5f5;
   --primitive-color-neutral-200: #e0e0e0;
+  --primitive-color-neutral-300: #bdbdbd;
   --primitive-color-neutral-600: #616161;
+  --primitive-color-neutral-700: #3a3f55;
+  --primitive-color-neutral-800: #23283d;
   --primitive-color-neutral-900: #212121;
   --primitive-color-neutral-900a18: rgba(33, 33, 33, 0.18); /** neutral.900 @ 18% — тінь */
+  --primitive-color-neutral-950a50: rgba(0, 0, 0, 0.5); /** чорний @ 50% — тінь у темній темі */
   --primitive-space-50: 2px;
   --primitive-space-100: 4px;
   --primitive-space-200: 8px;

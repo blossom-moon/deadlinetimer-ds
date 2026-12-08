@@ -2,8 +2,9 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { createRoot } from 'react-dom/client';
 import { DeadlineCard, type DeadlineCardProps } from './DeadlineCard';
 import '../build/tokens.css';
+import '../build/tokens.dark.css';
 
-const BUILD = 'v1.0';
+const BUILD = 'v1.1';
 
 /* ============================================================
  * Частина 2 · StorybookPlayground.tsx — вітрина документації
