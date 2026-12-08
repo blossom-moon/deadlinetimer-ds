@@ -19,8 +19,14 @@
   column-gap: var(--component-deadline-card-gap); row-gap: var(--component-deadline-card-stack-gap); }
 .dc-text { grid-area: text; } .dc-ring { grid-area: ring; align-self: start; } .dc-actions { grid-area: actions; padding-top: var(--component-deadline-card-stack-gap); }
 
-/* v1.0-rc: розкладка не реагує на ширину контейнера; ряд кнопок не переноситься */
-.dc-actions { flex-wrap: nowrap; }
+/* Container Query: compact, якщо власна ширина картки < 460 px (Завдання 2, Responsive Stand) */
+.dc-actions { flex-wrap: wrap; }
+@container dc (max-width: 459px) {
+  .dc-card[data-layout="auto"] { grid-template-areas: "text ring" "actions actions"; row-gap: var(--component-deadline-card-gap); }
+  .dc-card[data-layout="auto"] .dc-actions > .dc-btn { flex: 1 1 0; }
+}
+.dc-card[data-layout="compact"] { grid-template-areas: "text ring" "actions actions"; row-gap: var(--component-deadline-card-gap); }
+.dc-card[data-layout="compact"] .dc-actions > .dc-btn { flex: 1 1 0; }
 
 /* ===== Оболонка Storybook Playground (не входить у компонент) ===== */
 * { box-sizing: border-box; }
